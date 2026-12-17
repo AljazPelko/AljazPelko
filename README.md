@@ -19,7 +19,7 @@ Tukaj so tehnologije, ki jih trenutno uporabljam in se jih učim:
 
 - **Programski jeziki:** Java
 - **Orodja & Razvojno okolje:** Git, GitHub, VS Code
-- **Ostalo:** Osnove dela s terminalom, Markdown
+- **Ostalo:** Osnove dela s terminalom
 
 ---
 ### 📂 Moji izbrani projekti
