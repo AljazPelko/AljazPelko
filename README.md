@@ -24,7 +24,6 @@ Tukaj so tehnologije, ki jih trenutno uporabljam in se jih učim:
 ---
 ### 📂 Moji izbrani projekti
 
-- **🌐 [Seminarska naloga – TF2 Spletna stran](https://aljazpelko.github.io/Seminarska_naloga-TF2_Spletnastran/)**
   - Spletna stran, izdelana v okviru seminarske naloge.
   - **Tehnologije:** HTML, CSS
   - 💻 [Poglej izvorno kodo na GitHubu](https://github.com/AljazPelko/Seminarska_naloga-TF2_Spletnastran)
